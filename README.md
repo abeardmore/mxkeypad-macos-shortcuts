@@ -6,6 +6,16 @@ Run a shortcut from your Mac’s Shortcuts library with a single keypad press. P
 
 [**Download v1.2.2**](https://github.com/abeardmore/mxkeypad-macos-shortcuts/releases/tag/v1.2.2) · [End-user license agreement](EULA.txt)
 
+## See it in Logi Options+
+
+**Find the action** under **macOS Shortcuts → Shortcuts**.
+
+![Run Shortcut action in the Logi Options+ action library](docs/images/run-shortcut-action.png)
+
+**Assign it to a key** and choose a shortcut from the dropdown.
+
+![MX Keypad with the Run Shortcut editor and a selected shortcut](docs/images/keypad-shortcut-picker.png)
+
 ## Install and assign a shortcut
 
 1. Download `MacShortcuts_1_2_2.lplug4` from the release and double-click it.
