@@ -29,4 +29,4 @@ logiplugintool pack bin/Release MacShortcuts_1_2_2.lplug4
 logiplugintool verify MacShortcuts_1_2_2.lplug4
 ```
 
-An independent plugin by Adam Beardmore, available free of charge.
+
