@@ -1,0 +1,52 @@
+End-User License Agreement
+macOS Shortcuts plugin for Logitech MX Keypad
+
+1. Licensor and permission to use
+
+Adam Beardmore is the developer and licensor of the macOS Shortcuts plugin
+(the "Plugin"). Adam Beardmore grants you a nonexclusive license, at no
+charge, to install and use the Plugin on compatible systems you own or control.
+
+2. Source code
+
+The developer plans to publish the Plugin's source code on GitHub. Any
+permissions to modify or redistribute that source code are governed by the
+license accompanying the repository, if one is provided. This agreement
+grants permission to install and use the Plugin.
+
+3. Shortcut execution and local data
+
+The Plugin reads shortcut names and identifiers from your Mac to populate
+the shortcut picker and asks macOS to run the shortcut you select when you
+press its assigned key. The Plugin itself does not transmit those names or
+identifiers. You are responsible for choosing which shortcuts to assign
+and reviewing the actions they perform. Apple Shortcuts and any services
+used by your shortcuts are subject to their own terms.
+
+A key press can immediately run the assigned shortcut with the permissions
+you've granted in macOS. Before assigning a shortcut, review its actions
+and test it in Apple Shortcuts. Review the assignment again if you change
+the shortcut. Use the Plugin only where an unintended, repeated, or missed
+activation would be safe.
+
+4. As-is provision and support
+
+To the extent permitted by applicable law, the Plugin is provided "as is"
+and "as available", without warranties or guarantees of any kind. The
+developer makes no guarantee of compatibility, reliability, uninterrupted
+operation, or that the Plugin will meet your requirements. Support,
+maintenance, updates, and fixes are not guaranteed.
+
+5. Liability and statutory rights
+
+To the extent permitted by applicable law, the developer is not liable
+for indirect, incidental, or consequential losses arising from use of the
+Plugin. This agreement leaves intact any rights, warranties, remedies, and
+liabilities that applicable law does not allow to be excluded or limited.
+
+6. Logitech Marketplace
+
+Logitech distributes the Plugin through the Marketplace. Adam Beardmore
+alone grants the license under this agreement. Logitech is not a party
+to this agreement and has no responsibility or liability to end users
+under it, to the extent permitted by applicable law.

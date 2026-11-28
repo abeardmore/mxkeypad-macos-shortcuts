@@ -1,0 +1,12 @@
+type: plugin4
+name: MacShortcuts
+displayName: macOS Shortcuts
+description: Run shortcuts from the macOS Shortcuts app with a keypad press.
+pluginFileName: MacShortcutsPlugin.dll
+version: 1.2.2
+author: Adam Beardmore
+homePageUrl: http://github.adambeardmore.com
+pluginFolderMac: bin
+supportedDevices:
+    - LoupedeckExtendedFamily
+minimumLoupedeckVersion: 6.4
